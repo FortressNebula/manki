@@ -1,0 +1,13 @@
+{
+    "inline-math-symbol": "$",
+    "replacements": {
+        "reals": "\\mathbb{R}",
+        "ints": "\\mathbb{Z}",
+        "rats": "\\mathbb{Q}",
+        "nats": "\\mathbb{N}",
+        "->": "\\rightarrow",
+        "inf": "\\infty",
+        "eps": "\\epsilon",
+        "s.t.": ":"
+    }
+}
