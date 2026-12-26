@@ -12,7 +12,7 @@ Manki does not use a UI at all for creating cards. Instead, users can create the
 3. Move this "manki" folder into your add-on folder.
 4. Enjoy!
 
-# how to use
+# how to make manki decks
 Manki decks are stored in `.manki` files. An example Manki deck file might look like this:
 ```
 Analysis 1 Revision
@@ -34,3 +34,6 @@ Good question. I can't think of any.
 - Line 6 ends the card using `===` and starts a new one.
 
 Notice the file ends with `===` to ensure the last card is also registered. Simple as that!
+
+# how to import manki decks
+Once you've made your deck, you can open Anki and open the Tools menu. By pressing Import Manki Decks and choosing all your `.manki` files, you can import all your decks at once!
